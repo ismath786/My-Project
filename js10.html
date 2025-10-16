@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<script>
+    function f(){
+    var p=document.getElementById('i').value;
+    var t=/^[A-Za-z]+$/
+    if(p.match(t)){
+    alert('valid');
+    }
+    else{
+    alert('invalid');
+    }
+    }
+</script>
+<body>
+<div class="container w-50 border border-2 mt-3">
+Username
+<input type="text" id="i" class="mt-2 mb-2"><br>
+<button onclick="f()" class="mt-2 mb-2">Click</button>
+    </div>
+</body>
+</html>

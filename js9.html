@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+  <style>
+  .class1{
+  color:red;
+  }
+    .class2{
+  text-align:center;
+  }
+     .class3{
+  background-color:yellow;
+  font-size:40px;
+  }</style>
+  <script>
+    function f(){
+    document.getElementById('h').classList.add('class1','class2');
+    }
+    function g(){
+    document.getElementById('h').classList.remove('class2');
+    }
+    function h(){
+    document.getElementById('h').classList.toggle('class3');
+    }
+  </script>
+</head>
+<body>
+<h1 id="h">Heading</h1>
+<button onclick="f()">Add</button>
+<button onclick="g()">Remove</button>
+<button onclick="h()">Toggle</button>
+</body>
+</html>

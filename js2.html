@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Square</title>
+    <script>
+        function f(){
+        var n=document.getElementById('i').value;
+        document.getElementById('h').value=n**2;
+        }
+    </script>
+</head>
+<body>
+<div style="border:2px solid blue; width:25%; padding:20px;">
+<h2>number</h2>
+<input type="number" id="i"><br>
+<input type="button" value="square" onclick="f()"><br>
+    Square is<input id="h">
+    </div>
+</body>
+</html>
